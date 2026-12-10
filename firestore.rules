@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Solo las cuentas de esta lista pueden usar la app.
+    function permitida() {
+      return request.auth != null && request.auth.token.email_verified == true &&
+        request.auth.token.email.lower() in [
+          'tu-correo@gmail.com'
+          // añade aquí los correos que pueden usar tu copia
+        ];
+    }
+    // Cada persona solo puede leer y escribir sus propios datos.
+    match /usuarios/{uid}/{document=**} {
+      allow read, write: if permitida() && request.auth.uid == uid;
+    }
+  }
+}

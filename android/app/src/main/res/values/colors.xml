@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verde">#768E78</color>
+    <color name="crema">#F6F0E2</color>
+    <color name="tinta">#2F3A30</color>
+    <color name="gris">#6E7468</color>
+    <color name="miel">#FCC88A</color>
+    <color name="sello">#D66842</color>
+</resources>

@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "es.midia.app",
+    "sha256_cert_fingerprints": ["B4:7B:15:1B:76:3E:47:4E:BD:64:F8:16:EF:5A:2F:0F:96:80:A9:57:39:16:3A:1D:50:C5:C3:38:A5:C1:31:91"]
+  }
+}]

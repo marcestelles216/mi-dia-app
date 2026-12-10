@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="nueva" android:enabled="true" android:icon="@mipmap/ic_g0" android:shortcutShortLabel="@string/nueva_corta">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="es.midia.app" android:targetClass="es.midia.app.NuevaTareaActivity" />
+    </shortcut>
+</shortcuts>
